@@ -6,5 +6,6 @@ class EnergyCalculator:
         self.last_timestamp = None
 
     def update(self, sample: Sample) -> Telemetry:
-        # TODO: реализовать расчет мощности и накопление энергии
-        pass
+        # упрощенная телеметрия
+        return Telemetry(voltage=sample.voltage, current=sample.current, energy=self.total_energy,
+                         power=sample.voltage * sample.current, timestamp=sample.timestamp)

@@ -1,5 +1,3 @@
-from domain.models import Sample
-
 class LowPassFilter:
     def __init__(self, alpha: float):
         self.alpha = alpha

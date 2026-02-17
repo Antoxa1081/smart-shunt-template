@@ -1,8 +1,9 @@
 import asyncio
+
+from adapters.storage.sqlite_storage import SQLiteStorage
+from adapters.sensor.simulator_sensor import SimulatorSensor
 from app.config import load_config
-from adapters.simulator import SimulatorSensor
 from domain.energy import EnergyCalculator
-from adapters.sqlite_storage import SQLiteStorage
 
 async def worker():
     config = load_config()
