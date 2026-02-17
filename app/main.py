@@ -1,6 +1,6 @@
 import asyncio
 from app.config import load_config
-from adapters.simulator import SimulatorSensor
+from adapters.simulator_sensor import SimulatorSensor
 from domain.energy import EnergyCalculator
 from adapters.sqlite_storage import SQLiteStorage
 
